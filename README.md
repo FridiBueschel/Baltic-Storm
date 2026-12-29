@@ -2,6 +2,10 @@
 
 **Private release draft — not yet available for download.**
 
+**Work in Progress:** The demo is still in development. Minor visual issues may remain, particularly with textures and other graphical elements.
+
+Current integrated development build: `MT_Z246_K404_T13.22`.
+
 Baltic Storm is an independent fan-made modification for Steel & Rubble: Line of Contact. The demo is intended to make the opening mission of the fictional 2029 Baltic Storm campaign playable on its own. It takes place in Rakvere, Estonia. The rest of the campaign is not part of the demo.
 
 ## Requirements

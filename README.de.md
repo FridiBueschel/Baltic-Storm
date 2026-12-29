@@ -2,6 +2,10 @@
 
 **Interner Entwurf – noch nicht veröffentlicht.**
 
+**Work in Progress:** Die Demo befindet sich noch in Entwicklung. Insbesondere bei Texturen und anderen grafischen Elementen können noch kleinere Fehler auftreten.
+
+Aktueller integrierter Entwicklungsstand: `MT_Z246_K404_T13.22`.
+
 Baltic Storm ist eine eigenständige Fan-Modifikation für Steel & Rubble: Line of Contact. Die Demo soll die Auftaktmission der fiktiven Kampagne im Jahr 2029 eigenständig spielbar machen. Sie führt nach Rakvere in Estland. Alle weiteren Missionen bleiben der Kampagne vorbehalten.
 
 ## Voraussetzungen
