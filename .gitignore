@@ -1,0 +1,13 @@
+# Never track a local game executable, internal test data, profiles, or credentials.
+*.exe
+*.srsave
+*.log
+*.tmp
+*.zip
+*.7z
+*.pck
+*credentials*
+.env
+Privater_Test/
+Profil*/
+Quellstand.json
